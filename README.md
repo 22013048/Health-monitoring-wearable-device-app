@@ -1,4 +1,4 @@
-# capstone_proj
+# Health monitoring wearable devices
 
 A new Flutter project.
 
