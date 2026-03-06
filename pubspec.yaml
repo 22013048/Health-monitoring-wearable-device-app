@@ -1,0 +1,31 @@
+name: capstone_proj
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  fl_chart: ^0.70.1
+  provider: ^6.0.5
+  http: ^1.2.2
+  image_picker: ^0.8.5+3
+  flutter_secure_storage: ^8.0.0
+  firebase_core: ^3.10.0  # Latest version of firebase_core
+  firebase_messaging: ^15.2.0  # Updated to latest compatible version
+  cloud_firestore: ^5.6.1   # Latest version of cloud_firestore
+  cloud_firestore_web: ^4.4.1  # Matched with cloud_firestore compatibility
+  shared_preferences: ^2.0.15
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
